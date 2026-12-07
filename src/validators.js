@@ -176,6 +176,7 @@ export default {
         return err;
     },
     tradeToken: limitedString(8, 8),
+    port: limitedNumber(1, 65535),
     byte: limitedNumber(0, 255),
     ushort: limitedNumber(0, 65535),
     uint: limitedNumber(0, 4294967295)
